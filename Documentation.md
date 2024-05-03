@@ -63,3 +63,5 @@ When executing the `Add-Migration` or `Update-Database` commands in the Package 
    set pwd=your_password
    set port=your_database_port
    set database=your_database_name
+
+# Azure
