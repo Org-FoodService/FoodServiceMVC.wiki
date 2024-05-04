@@ -1,4 +1,11 @@
-Welcome to the DotNetMVCFoodService wiki!
+🚀 Welcome to the DotNetMVCFoodService wiki!
+
+_**Due to GitHub's wiki limitations, we recommend using the sidebar instead of "Pages" for navigation.**_
+
+## Project Status
+📅 **Development Start Date:** 29/04/2024
+
+🔧 The project is currently in development. 
 
 # FoodService: Restaurant Management Web Application
 
@@ -41,6 +48,5 @@ FoodService is a comprehensive web application designed to streamline operations
 - **Enhanced Customer Experience:** By offering features such as online ordering, customizable menus, and loyalty programs, restaurants can provide a more personalized and convenient experience for their customers.
 - **Improved Decision Making:** Access to real-time data and analytics empowers restaurant owners and managers to make informed decisions that drive business growth and profitability.
 - **Scalability:** Our solution is scalable and adaptable to the needs of restaurants of all sizes, from small cafes to large chain establishments.
-
 
 ---
