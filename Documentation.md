@@ -13,7 +13,7 @@ By leveraging MySQL, the project benefits from a stable and efficient database s
 
 # Programming
 
-### .NET Framework
+## .NET Framework
 
 For this project, we have chosen to utilize the .NET framework, specifically version 8.0, developed by Microsoft. .NET provides a versatile and comprehensive development environment, offering tools, libraries, and languages to create a wide range of applications.
 
